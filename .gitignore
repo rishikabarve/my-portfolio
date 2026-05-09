@@ -20,6 +20,11 @@
 # production
 /build
 
+# generated or unnecessary files
+/node_modules
+/AGENTS.md
+/CLAUDE.md
+
 # misc
 .DS_Store
 *.pem
